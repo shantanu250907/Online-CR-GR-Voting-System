@@ -1,0 +1,31 @@
+
+> Task :backend:compileJava
+C:\Users\Admin\AndroidStudioProjects\prac1\backend\src\main\java\com\example\votingapp\controller\VotingController.java:83: error: cannot find symbol
+            long count = voteRepository.countByCandidateIdAndElectionId(c.getCandidateId(), electionId);
+                                                                         ^
+  symbol:   method getCandidateId()
+  location: variable c of type Candidate
+1 error
+
+> Task :backend:compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/Admin/AndroidStudioProjects/prac1/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':backend:compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\Admin\AndroidStudioProjects\prac1\backend\src\main\java\com\example\votingapp\controller\VotingController.java:83: error: cannot find symbol
+              long count = voteRepository.countByCandidateIdAndElectionId(c.getCandidateId(), electionId);
+                                                                           ^
+    symbol:   method getCandidateId()
+    location: variable c of type Candidate
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 13s
+1 actionable task: 1 executed

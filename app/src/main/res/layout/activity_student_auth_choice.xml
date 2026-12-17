@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="#F5F5F5">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@android:drawable/ic_menu_myplaces"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Student Icon" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome Student"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#333333" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Please login or register to cast your vote"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="48dp"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/btnGoToLogin"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Login"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:textAllCaps="false"
+        android:backgroundTint="#A7E3D8"
+        />
+
+    <Button
+        android:id="@+id/btnGoToRegister"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Register"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:backgroundTint="#BDECC8"/>
+    <TextView
+        android:id="@+id/tvBackToRoles"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back to Role Selection"
+        android:textColor="#6200EE"
+        android:layout_marginTop="24dp"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>

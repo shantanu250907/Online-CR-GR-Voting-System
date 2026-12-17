@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Prac1"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".RoleSelectionActivity" android:exported="false" />
+
+        <activity android:name=".StudentLoginActivity" android:exported="false" />
+        <activity android:name=".AdminLoginActivity" android:exported="false" />
+        <activity android:name=".StudentDashboardActivity" android:exported="false" />
+        <activity android:name=".AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".CandidateListActivity" android:exported="false" />
+        <activity android:name=".CandidateProfileActivity" android:exported="false" />
+        <activity android:name=".VoteConfirmationActivity" android:exported="false" />
+        <activity android:name=".VoteSuccessActivity" android:exported="false" />
+        <activity android:name=".ManageCandidatesActivity" android:exported="false" />
+        <activity android:name=".ManageStudentsActivity" android:exported="false" />
+        <activity android:name=".ManageElectionsActivity" android:exported="false" />
+        <activity android:name=".ResultsActivity" android:exported="false" />
+        <activity android:name=".StudentAuthChoiceActivity" android:exported="false" />
+        <activity android:name=".StudentRegisterActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

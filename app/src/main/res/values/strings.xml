@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CRvote</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="welcome"></string>
+    <string name="student_name_placeholder">Shantanu Sonawane</string>
+    <string name="student_id_placeholder">ID: DS121</string>
+    <string name="prn_label">PRN Number</string>
+    <string name="prn_placeholder">2021010101</string>
+    <string name="department_label">Department</string>
+    <string name="department_placeholder">Data Science</string>
+    <string name="division_label">Division</string>
+    <string name="division_placeholder">B</string>
+    <string name="department_icon">Department Icon</string>
+    <string name="division_icon">Division Icon</string>
+    <string name="current_election">Current Election</string>
+    <string name="election_icon">Election Icon</string>
+    <string name="election_title_placeholder">Class Representative 2026</string>
+    <string name="status_completed">COMPLETED</string>
+    <string name="status_voted">VOTED</string>
+    <string name="vote_submitted">VOTE SUBMITTED</string>
+    <string name="choose_candidate">CHOOSE CANDIDATE</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="candidates_icon">Candidates Icon</string>
+    <string name="candidates">Candidates</string>
+    <string name="arrow_icon">Arrow Icon</string>
+    <string name="results_icon">Results Icon</string>
+    <string name="results">Results</string>
+    <string name="sign_out">SIGN OUT</string>
+</resources>

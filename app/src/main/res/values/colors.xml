@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_purple">#4A148C</color>
+    <color name="primary_blue">#1A237E</color>
+
+    <color name="bg_light">#F5F7FB</color>
+    <color name="text_dark">#2D3436</color>
+    <color name="text_muted">#636E72</color>
+
+    <color name="grad_start">#6A11CB</color>
+    <color name="grad_end">#2575FC</color>
+
+    <color name="card_election_start">#1e3c72</color>
+    <color name="card_election_end">#2a5298</color>
+
+    <color name="card_candidates_start">#8E2DE2</color>
+    <color name="card_candidates_end">#4A00E0</color>
+
+    <color name="card_results_start">#00d2ff</color>
+    <color name="card_results_end">#3a7bd5</color>
+
+    <color name="status_voted">#00B894</color>
+    <color name="status_completed">#dfe6e9</color>
+
+    <color name="logout_bg">#FFF0F0</color>
+    <color name="logout_text">#D63031</color>
+
+    <!-- Splash Screen Colors -->
+    <color name="splash_bg">#FFFFFF</color>
+    <color name="splash_accent">#F0EEFF</color>
+    <color name="splash_title">#0F0A70</color>
+    <color name="splash_subtitle">#7F8C8D</color>
+    <color name="splash_dot_active">#6C5CE7</color>
+    <color name="splash_dot_inactive">#E0DDFE</color>
+
+    <!-- Candidate Card Colors -->
+    <color name="card_strip_purple">#6C5CE7</color>
+    <color name="card_strip_blue">#0984E3</color>
+    <color name="card_strip_green">#00B894</color>
+
+    <color name="btn_bg_purple">#F0EEFF</color>
+    <color name="btn_bg_blue">#E3F2FD</color>
+    <color name="btn_bg_green">#E8F5E9</color>
+
+    <!-- New Select Student Screen Colors -->
+    <color name="select_student_header_bg">#CBB6FF</color>
+    <color name="select_student_header_text">#30106B</color>
+    <color name="select_student_card_bg">#292735</color>
+    <color name="select_student_screen_bg">#F4F5FA</color>
+    <color name="select_student_details_text">#BDC3C7</color>
+
+    <!-- Accent Colors -->
+    <color name="student_accent_purple">#B69AFF</color>
+    <color name="student_accent_blue">#49A1F5</color>
+    <color name="student_accent_teal">#31CDBB</color>
+
+</resources>
